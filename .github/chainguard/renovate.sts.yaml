@@ -43,5 +43,4 @@ repositories:
   - screenreader-fleet
   - control
   - lab
-  - toolchain
   - .github
