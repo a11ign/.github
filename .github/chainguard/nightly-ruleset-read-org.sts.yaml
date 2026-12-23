@@ -22,7 +22,6 @@ permissions:
   metadata: read
 repositories:
   - a11ign
-  - agent-org
   - screenreader-worker
   - documents
   - screenreader-fleet
